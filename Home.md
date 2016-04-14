@@ -1,4 +1,4 @@
-### Sprite Animation Player
+### Sprite Sheet Player
 ---
 ### Sprite Exporter
 ### Sprite Packer
